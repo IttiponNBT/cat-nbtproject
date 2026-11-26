@@ -1,0 +1,14 @@
+# Office temporary / lock files
+~$*
+*.tmp
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Local Claude settings (may contain personal config)
+.claude/settings.local.json
+
+# Secrets (just in case)
+.env
+.env.*

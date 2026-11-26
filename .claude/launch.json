@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "presentation",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/Users/Lenovo/AppData/Local/Temp/claude/D--AI-CAT-project/4ab64679-2e2c-4b64-a009-45bb98422f37/scratchpad/serve.js", "D:/AI/CAT project/presentation", "8765"],
+      "port": 8765
+    },
+    {
+      "name": "layout-render",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/Users/Lenovo/AppData/Local/Temp/claude/D--AI-CAT-project/4ab64679-2e2c-4b64-a009-45bb98422f37/scratchpad/serve.js", "C:/Users/Lenovo/AppData/Local/Temp/claude/D--AI-CAT-project/4ab64679-2e2c-4b64-a009-45bb98422f37/scratchpad/render", "8766"],
+      "port": 8766
+    }
+  ]
+}
